@@ -1,0 +1,21 @@
+{
+  "name": "शब्दसखा - लेखकांचा मित्र",
+  "short_name": "शब्दसखा",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#4a90e2",
+  "description": "मराठी लेखक आणि कवींसाठी एक प्रगत लेखन साधन.",
+  "icons": [
+    {
+      "src": "./src/assets/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "./src/assets/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
