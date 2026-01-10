@@ -1,81 +1,22 @@
-<!DOCTYPE html>
-<html lang="mr">
+<!doctype html>
+<html lang="en">
 
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>शब्दसखा</title>
-    <meta name="description" content="मराठी लेखक आणि कवींसाठी एक प्रगत लेखन साधन.">
-    <link rel="manifest" href="./manifest.json">
-    <meta name="theme-color" content="#4a90e2">
-    <link rel="stylesheet" href="./src/style.css">
-    <!-- Load Libraries Global to avoid ESM issues with UMD builds -->
-    <script src="./src/assets/lib/jspdf.min.js"></script>
-    <script src="./src/assets/lib/html2canvas.min.js"></script>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Shabdasakha</title>
+    <!-- Preconnect for Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Mukta:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
 </head>
 
 <body>
-    <div id="app">
-        <!-- Splash Screen -->
-        <div id="splash-screen" class="splash-screen">
-            <h1 class="logo-text">शब्दसखा</h1>
-            <p>तुमच्या शब्दांना नवी ओळख...</p>
-        </div>
-
-        <!-- Main Content Area (Hidden initially) -->
-        <main id="main-content" style="display: none;">
-            <header class="app-header">
-                <button id="menu-btn" aria-label="Menu">☰</button>
-                <h1>शब्दसखा</h1>
-                <div class="header-actions">
-                    <!-- Future actions like share/save -->
-                </div>
-            </header>
-
-            <div id="view-container">
-                <!-- Dynamic Views will be injected here -->
-                <div class="welcome-card">
-                    <h2>स्वागत आहे!</h2>
-                    <p>तुमचा लेखन प्रवास येथून सुरू करा.</p>
-                </div>
-            </div>
-
-            <nav class="bottom-nav">
-                <button class="nav-item active" data-target="home">
-                    <span>🏠</span>
-                    <span>होम</span>
-                </button>
-                <button class="nav-item" data-target="write">
-                    <span>✍️</span>
-                    <span>लिहा</span>
-                </button>
-                <button class="nav-item" data-target="codex">
-                    <span>📚</span>
-                    <span>संग्रह</span>
-                </button>
-                <button class="nav-item" data-target="profile">
-                    <span>👤</span>
-                    <span>प्रोफाइल</span>
-                </button>
-            </nav>
-        </main>
-    </div>
-
-    <script type="module" src="./src/main.js"></script>
-    <script>
-        // Register Service Worker
-        if ('serviceWorker' in navigator) {
-            window.addEventListener('load', () => {
-                navigator.serviceWorker.register('./sw.js')
-                    .then(registration => {
-                        console.log('SW registered:', registration);
-                    })
-                    .catch(error => {
-                        console.log('SW registration failed:', error);
-                    });
-            });
-        }
-    </script>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
 </body>
 
 </html>

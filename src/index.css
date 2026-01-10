@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    body {
+        @apply bg-gray-50 text-gray-900 font-sans;
+    }
+}
+
+.tactile-btn {
+    @apply transition-transform duration-150 ease-out active:scale-110 active:shadow-lg shadow-tactile hover:shadow-tactile-hover hover:-translate-y-1;
+}
+
+/* Custom Bouncy Keyframes if needed, but Tailwind scale is smoother for buttons */
